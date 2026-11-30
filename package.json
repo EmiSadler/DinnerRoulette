@@ -1,8 +1,6 @@
 {
-  "devDependencies": {
-    "vitest": "^5.1.2"
-  },
-  "scripts": { 
-    "test": "vitest"
+  "private": true,
+  "scripts": {
+    "test": "npm test --prefix dinnerRoulette --"
   }
 }
