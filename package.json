@@ -2,5 +2,8 @@
   "private": true,
   "scripts": {
     "test": "npm test --prefix dinnerRoulette --"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0"
   }
 }
