@@ -1,0 +1,43 @@
+.meal-card {
+  max-width: 640px;
+  margin: 32px auto;
+  padding: 24px;
+  text-align: left;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+
+  h2 {
+    margin-bottom: 16px;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+  }
+
+  p {
+    /* Keep the line breaks from the API's instructions text */
+    white-space: pre-line;
+  }
+}
+
+.ingredients-list {
+  list-style: none; /* removes the bullets */
+  padding: 0;
+  margin: 0 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 6px 16px;
+
+  li {
+    padding: 6px 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-h);
+  }
+}
