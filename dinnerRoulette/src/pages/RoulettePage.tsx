@@ -1,29 +1,15 @@
-import { fetchRandomMeal } from '../libs/mealdb';
-import { useState } from 'react';
-import type { Meal } from '../types/meal';
 import { MealCard } from '../components/MealCard';
 import '../css/RoulettePage.css';
+import { useRandomMeal } from '../hooks/useRandomMeal';
 
 export function RoulettePage() {
-    const [meal, setMeal] = useState<Meal | null>(null);
-    const [isLoading, setIsLoading] = useState(false);
+  const { meal, isLoading, spin } = useRandomMeal();
 
-
-async function handleSpin() {
-    setIsLoading(true);
-    try {
-        const newMeal = await fetchRandomMeal();
-        setMeal(newMeal);
-    } finally {
-        setIsLoading(false);
-    }
-}
-
-    return (
+  return (
         <div className="roulette-page">
             <h1>Dinner Roulette</h1>
             <p>Feeling indecisive about what to cook for dinner? Let Dinner Roulette help you decide!</p>
-            <button className="roulette-button" onClick={handleSpin} disabled={isLoading}>
+            <button className="roulette-button" onClick={spin} disabled={isLoading}>
                 {isLoading ? 'Spinning...' : 'Spin the Wheel'}
             </button>
             {meal && <MealCard meal={meal} />}
