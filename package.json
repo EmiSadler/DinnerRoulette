@@ -4,6 +4,7 @@
     "test": "npm test --prefix dinnerRoulette --"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.120.0"
+    "@supabase/supabase-js": "^2.120.0",
+    "react-router": "^8.5.3"
   }
 }
