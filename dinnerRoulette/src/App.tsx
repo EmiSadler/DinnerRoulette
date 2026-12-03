@@ -1,15 +1,16 @@
-import { useState } from 'react'
 import { RoulettePage } from './pages/RoulettePage'
 import './App.css'
+import { Routes, Route } from 'react-router';
+import { PlanPage } from './pages/PlanPage';
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-    <RoulettePage />
-    </>
-  )
+    <Routes>
+      <Route path="/" element={<RoulettePage />} />
+      <Route path="/plan" element={<PlanPage />} />
+    </Routes>
+  );
 }
 
 export default App
+
