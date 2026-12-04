@@ -5,7 +5,7 @@ export function MealCard({ meal }: { meal: Meal }) {
     return (
         <div className="meal-card">
             <h2>{meal.name} - {meal.category} - {meal.country}</h2>
-            <img src={meal.thumbnail} alt={meal.name} />
+            {meal.thumbnail && <img src={meal.thumbnail} alt={meal.name} />}
             <ul className="ingredients-list">
                 {meal.ingredients.map((ingredient, index) => (
                     <li key={index}>
